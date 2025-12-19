@@ -1,1 +1,1 @@
-## KAMP Purging aktivieren
+# KAMP Purging aktivieren
