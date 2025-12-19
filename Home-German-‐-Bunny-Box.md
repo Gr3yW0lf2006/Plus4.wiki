@@ -206,11 +206,12 @@ Du startest kiauh ganz einfach per SSH indem du
 ./kiauh/kiauh.sh
 ```
 
-eingibst.<br/>
+eingibst.
+<br/>
 
 
-> [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
+# Achtung!!
+Keine anderen Komponenten außer FLUIDD updaten!!
 
 
 </details>
