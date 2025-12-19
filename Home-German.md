@@ -9,11 +9,17 @@
 ## Verbessertes Bed-Mesh
 
 Zum Original geht es [hier](https://github.com/qidi-community/Plus4-Wiki/blob/main/content/more-accurate-bed-meshing/README.md)
-<br/>Hier die deutsche Version
+<br/>[Hier](https://github.com/Gr3yW0lf2006/Plus4/wiki/Home-German-%E2%80%90-Verbesserts-Bed%E2%80%90Mesh) die deutsche Version
 <br/>
 ***
 
 ## Verbesserte Mainboard-Kühlung
+
+[Da](https://github.com/qidi-community/Plus4-Wiki/tree/main/content/adaptive-main-board-cooling) findest du das Original
+<br/> und [dort](https://github.com/Gr3yW0lf2006/Plus4/wiki/Home-German-%E2%80%90-Verbesserte-Mainboard%E2%80%90K%C3%BChlung) eine deutsche Anleitung
+<br/>
+
+***
 
 ## KAMP-Purge-Line
 
