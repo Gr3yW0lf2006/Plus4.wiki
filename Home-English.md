@@ -21,7 +21,7 @@
 </details>
 
 <details>
-<summary>To enable KAMP purging</summary>
+<summary>How to enable KAMP purging</summary>
 
 To use the KAMP purge line instead of the original ones take a look [here](https://github.com/qidi-community/Plus4-Wiki/tree/main/content/kamp-purging)
 
