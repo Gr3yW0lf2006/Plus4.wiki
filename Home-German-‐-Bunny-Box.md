@@ -222,5 +222,9 @@ Keine anderen Komponenten außer FLUIDD updaten!!
 
 
 ***
+## Weitere Hilfe
+
+Unterstützung und Hilfe findest du in der [offiziellen Happy Hare Dokumentation](https://github.com/moggieuk/Happy-Hare/wiki)
+***
 > [!CAUTION]
 > Nur für erfahrene Benutzer!!
