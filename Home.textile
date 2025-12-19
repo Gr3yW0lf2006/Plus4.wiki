@@ -1,6 +1,6 @@
 *Welcome to the Plus4*
 
-"English":url https://github.com/Gr3yW0lf2006/Plus4/wiki/Home_English
+"English":url=https://github.com/Gr3yW0lf2006/Plus4/wiki/Home_English
 
 or
 
