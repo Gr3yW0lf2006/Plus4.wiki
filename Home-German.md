@@ -30,3 +30,5 @@ Zu dem [Original](https://github.com/qidi-community/Plus4-Wiki/tree/main/content
 
 
 ## "Happy Hare" für die Qidi-Box
+[Hier](https://github.com/Wazzup77/Bunny-Box/tree/main/Plus4#additional-help) kommst du zu den Originalen
+<br/> und [da](https://github.com/Gr3yW0lf2006/Plus4/wiki/Home-German-%E2%80%90-Bunny-Box) zur deutschen Anleitung
