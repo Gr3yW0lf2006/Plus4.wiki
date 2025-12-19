@@ -1,0 +1,2 @@
+> [!IMPORTANT]
+> Es wurde berichtet, dass der hier dokumentierte Ansatz nicht bei allen Maschinen zuverlässig funktioniert. Ich vermute, dass dies auf Unterschiede bei den verbauten induktiven Sensoren zurückzuführen ist. Wie unten erwähnt, waren die Abweichungen von Messung zu Messung in meinem Fall sehr gering, jedoch haben einige Nutzer auf Discord von deutlich größeren Abweichungen berichtet. Solltest du mit den folgenden Empfehlungen auf Probleme stoßen, kehre bitte zur ursprünglichen Standardkonfiguration zurück.
