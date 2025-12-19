@@ -22,5 +22,11 @@ Zum Original geht es [hier](https://github.com/qidi-community/Plus4-Wiki/blob/ma
 ***
 
 ## KAMP-Purge-Line
+Zu dem [Original](https://github.com/qidi-community/Plus4-Wiki/tree/main/content/kamp-purging)
+<br/> oder der [deutschen Version](https://github.com/Gr3yW0lf2006/Plus4/wiki/Home-German-%E2%80%90-Kamp-Purge-Line)
+<br/>
+
+***
+
 
 ## "Happy Hare" für die Qidi-Box
