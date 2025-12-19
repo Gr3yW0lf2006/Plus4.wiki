@@ -216,3 +216,6 @@ Keine anderen Komponenten außer FLUIDD updaten!!
 
 </details>
 
+<details>
+<summary> TODO - Anleitung zum Kalibrieren!</summary>
+</details>
