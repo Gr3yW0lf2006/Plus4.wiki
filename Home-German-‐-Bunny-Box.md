@@ -380,6 +380,10 @@ spoolman_support: pull
 
 ändern.
 </details>
+
+
+***
+
 <details>
 <summary>Web-Interface</summary>
 Wenn du einen eigenen Abschnitt in der Weboberfläche deines Druckers haben möchtest, installiere Baseline Fluidd oder Mainsail, da beide Happy Hare (HH) bereits integriert haben.
