@@ -195,7 +195,7 @@ Die Qidi Box verfügt über einen AHT20_F-Temperatursensor, der leider nicht mit
 Verbinde dich einfach per SSH mit deinem Drucker und führe Folgendes aus:
 
 ```
-cd /home/pi/klipper/klippy/extras
+cd /home/mks/klipper/klippy/extras
 
 cp aht20_f.py aht20_f.py.bak
 
