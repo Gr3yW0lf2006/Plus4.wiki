@@ -208,6 +208,34 @@ Wenn du das Standard-Klipper oder eine andere Klipper-Variante nutzt, musst du `
 </details>
 
 ***
+<details>
+<summary>Moonraker-Änderungen</summary>
+<br/>
+Du solltest unbedingt den Update-Manager in Monnraker ausschalten, um unerwünsche Updates von deinem Drucker fern zu halten!
+
+Dazu einfach den Eintrag in der monnraer.cfg auskommentieren
+
+```
+[update_manager happy-hare]
+type: git_repo
+path: ~/Happy-Hare
+origin: https://github.com/moggieuk/Happy-Hare.git
+primary_branch: main
+managed_services: klipper
+````
+
+```
+#[update_manager happy-hare]
+#type: git_repo
+#path: ~/Happy-Hare
+#origin: https://github.com/moggieuk/Happy-Hare.git
+#primary_branch: main
+#managed_services: klipper
+````
+
+</details>
+
+***
 ### Wenn du es bis hier hin geschafft hast, sollte die Hardware funktionieren. Der Grund, warum du aber noch immer nicht drucken kannst, liegt einfach daran, daß die Kalibration noch fehlt!
 <br/>
 
