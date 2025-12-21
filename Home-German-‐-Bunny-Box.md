@@ -114,6 +114,7 @@ gcode:
 +                SET_STEPPER_ENABLE STEPPER='stepper_mmu_gear' enable=0
 +            {% elif printer.mmu.tool > 0 %}
 +                SET_STEPPER_ENABLE STEPPER=('stepper_mmu_gear_' ~ {slot_sync}) enable=0
++            {% endif %}
         {% endif %}
 
 ```
