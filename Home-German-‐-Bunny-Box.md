@@ -197,8 +197,6 @@ Verbinde dich einfach per SSH mit deinem Drucker und führe Folgendes aus:
 ```
 cd /home/mks/klipper/klippy/extras
 
-cp aht20_f.py aht20_f.py.bak
-
 wget https://raw.githubusercontent.com/Wazzup77/Happy-Hare-Plus4-Configs/main/aht20_f.py
 
 ```
