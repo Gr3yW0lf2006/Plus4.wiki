@@ -15,14 +15,49 @@ wget -qO - https://raw.githubusercontent.com/Wazzup77/Bunny-Box/refs/heads/main/
 ```
 
 Das Skript erstellt eine Sicherung deiner Konfigurationen, lädt die erforderlichen Dateien herunter, fordert dich zur Eingabe deiner Serien-ID auf und installiert Happy Hare automatisch. Vergiss nicht, die Maschinen-G-Codes in deinem Slicer zu aktualisieren und die dafür [bereitgestellten G-Codes](https://github.com/Gr3yW0lf2006/Plus4/wiki/Maschinen-GCodes) zu verwenden.
+> [!CAUTION]
+> Das Installationsprogramm kalibriert deine MMU nicht. Nach der Installation musst du unbedingt eine Kalibrierung durchführen, bevor du den ersten Druck > startest – siehe [„KALIBRIERUNG — VOR DER ERSTEN VERWENDUNG ZWINGEND ERFORDERLICH“](#my-custom-anchor-point) am Ende dieser Anleitung.
+
+Dies ist der Schritt, der am häufigsten übersehen wird.
+
+## RÜCKKEHR ZUR ORIGINALFIRMWARE
+
+Das Installationsskript dient gleichzeitig als Deinstallationsskript. Wenn du es auf einem Drucker erneut ausführst, auf dem BunnyBox bzw. Happy Hare bereits installiert ist, wird dir eine Option zum Zurücksetzen bzw. Wiederherstellen des Originalzustands angeboten.
+<br />
+````
+wget -qO - https://raw.githubusercontent.com/Wazzup77/Bunny-Box/refs/heads/main/Plus4/install-bb-p4.sh | bash
+````
+
+Wenn das Menü erscheint, wähle „2) Revert to stock“ (Zur Originalfirmware zurückkehren). Das Skript wird dann:
++ `printer.cfg` und `gcode_macro.cfg` aus dem ältesten backup_hh_*-Verzeichnis wiederherstellen (deinem Snapshot vor der Installation)
++ die aktuelle `bunnybox_macros.cfg` sowie den Ordner` mmu/` in ein neues Verzeichnis `backup_revert_<Zeitstempel>`/ verschieben, sodass die Rückkehr zur Originalfirmware bei Bedarf wieder rückgängig gemacht werden kann,
++ den Eintrag `mmu__revision` aus der Datei `saved_variables.cfg` entfernen und
++ Klipper und Moonraker mit `sudo systemctl restart klipper` neu starten oder alternativ den Drucker aus- und wieder einschalten (Power Cycle).
+
+## Automatisierte Rückkehr zur Originalfirmware (für Skripte ohne Benutzereingabe).
+Wenn du die Wiederherstellung aus einem anderen Skript heraus aufrufen möchtest, übergib den Parameter `--revert`, um das Menü vollständig zu überspringen:
+````
+# Standalone (one-liner)
+wget -qO - https://raw.githubusercontent.com/Wazzup77/Bunny-Box/refs/heads/main/Plus4/install-bb-p4.sh | bash -s -- --revert
+
+# Or from a cloned repo
+./install-bb-p4.sh --revert
+````
+Verwende `--help`, um alle verfügbaren Optionen (Flags) anzuzeigen.
+
+Die Wiederherstellung belässt das geklonte Repository `~/Happy-Hare/` sowie das benutzerdefinierte Modul `aht10.py` auf dem Datenträger. Diese sind unbedenklich, solange in der `printer.cfg` nicht mehr auf sie verwiesen wird.
+
+
 
 > [!CAUTION]
 > Die benötigten Daten bitte unbedingt von der [Originalseite](https://github.com/Wazzup77/Bunny-Box/tree/main/Plus4#additional-help) herunterladen!!
 
-> [!WARNING]
-> Das Synchronisieren zwischen Qidi Box und Qidi Studio funtioniert im Moment NOCH NICHT!!!
+
 <br/>
 <br/>
+
+
+
 
 ## manuelle Installation
 
@@ -256,10 +291,13 @@ managed_services: klipper
 ***
 ### Wenn du es bis hier hin geschafft hast, sollte die Hardware funktionieren. Der Grund, warum du aber noch immer nicht drucken kannst, liegt einfach daran, daß die Kalibration noch fehlt!
 <br/>
+<a name="my-custom-anchor-point"></a>
 
+# KALIBRIERUNG — VOR DER ERSTEN VERWENDUNG ZWINGEND ERFORDERLICH
 Detailiertere Anweisungen auf englisch findest du direkt bei [Happy Hare](https://github.com/moggieuk/Happy-Hare/wiki/MMU-Calibration-TypeB).
 
 <br/>
+
 
 > [!IMPORTANT]
 > Beim erstmaligen Kalibrieren musst du die Schritte in der vorgeschriebenen Reihenfolge ausführen. Nach Abschluss kannst du einzelne Schritte erneut kalibrieren, beachte jedoch, dass sich einige Kalibrierungsänderungen auf andere auswirken. Wenn du z. B. die Getriebe kalibrierst, musst du anschließend den Encoder und die Schlauchlänge neu kalibrieren.
