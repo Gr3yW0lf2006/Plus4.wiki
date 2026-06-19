@@ -14,7 +14,7 @@ Der einfachste Weg, Happy Hare auf deinem Qidi Plus4 zu installieren, ist die Ve
 wget -qO - https://raw.githubusercontent.com/Wazzup77/Bunny-Box/refs/heads/main/Plus4/install-bb-p4.sh | bash
 ```
 
-Das Skript erstellt eine Sicherung deiner Konfigurationen, lädt die erforderlichen Dateien herunter, fordert dich zur Eingabe deiner Serien-ID auf und installiert Happy Hare automatisch. Vergiss nicht, die Maschinen-G-Codes in deinem Slicer zu aktualisieren und die dafür bereitgestellten G-Codes zu verwenden.
+Das Skript erstellt eine Sicherung deiner Konfigurationen, lädt die erforderlichen Dateien herunter, fordert dich zur Eingabe deiner Serien-ID auf und installiert Happy Hare automatisch. Vergiss nicht, die Maschinen-G-Codes in deinem Slicer zu aktualisieren und die dafür [bereitgestellten G-Codes](url) zu verwenden.
 
 > [!CAUTION]
 > Die benötigten Daten bitte unbedingt von der [Originalseite](https://github.com/Wazzup77/Bunny-Box/tree/main/Plus4#additional-help) herunterladen!!
