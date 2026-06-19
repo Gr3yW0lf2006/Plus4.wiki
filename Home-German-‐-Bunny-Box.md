@@ -1,3 +1,21 @@
+# Installation
+> [!IMPORTANT]
+> Entferne sämtliches Filament aus der Box, bevor du beginnst. Sobald Happy Hare installiert ist, kannst du kein Filament mehr laden oder entladen, bis die Kalibrierung abgeschlossen ist. Außerdem muss die Getriebekalibrierung durchgeführt werden, während das Filament bündig am Gate abgeschnitten ist – also nicht vollständig eingeführt. Entlade daher jetzt jedes Gate, solange noch die originale Qidi-Firmware die Kontrolle hat.
+
+## automatische Installation
+
+Der einfachste Weg, Happy Hare auf deinem Qidi Plus4 zu installieren, ist die Verwendung des bereitgestellten automatisierten Skripts.
+
+1. Verbinde dich per SSH mit deinem Drucker.
+2. Lade das Skript herunter und führe es aus: 
+
+
+```
+wget -qO - https://raw.githubusercontent.com/Wazzup77/Bunny-Box/refs/heads/main/Plus4/install-bb-p4.sh | bash
+```
+
+Das Skript erstellt eine Sicherung deiner Konfigurationen, lädt die erforderlichen Dateien herunter, fordert dich zur Eingabe deiner Serien-ID auf und installiert Happy Hare automatisch. Vergiss nicht, die Maschinen-G-Codes in deinem Slicer zu aktualisieren und die dafür bereitgestellten G-Codes zu verwenden.
+
 > [!CAUTION]
 > Die benötigten Daten bitte unbedingt von der [Originalseite](https://github.com/Wazzup77/Bunny-Box/tree/main/Plus4#additional-help) herunterladen!!
 
@@ -6,7 +24,7 @@
 <br/>
 <br/>
 
-## Installation
+## manuelle Installation
 
 <details>
 
